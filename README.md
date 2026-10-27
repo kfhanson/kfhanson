@@ -16,7 +16,7 @@ Currently working on DRL, Genetic Algorithms, LLMs, Harness Engineering, etc.
 
 ### Connect
 
-[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=about.me&logoColor=white)](https://kfhanson.github.io/karldritz/)
+[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=about.me&logoColor=white)](https://karldritz.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/karldritz)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kfhanson.2508@gmail.com)
 
